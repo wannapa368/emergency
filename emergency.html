@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คำแนะนำฉุกเฉิน | 2568-03-09</title>
+
+    <!-- ฟอนต์ -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Noto Sans Thai', sans-serif;
+            margin: 0;
+            background: #f5faff;
+            color: #1a1a1a;
+            line-height: 1.8;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(rgba(0, 60, 170, 0.7), rgba(0, 60, 170, 0.7)),
+                        url('https://images.unsplash.com/photo-1530026186672-3c7c49d94c8c?auto=format&fit=crop&w=1400&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 20px;
+            opacity: 0.95;
+        }
+
+        /* Section */
+        section {
+            max-width: 950px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 3px 18px rgba(0,0,0,0.1);
+            animation: fadeInUp 0.6s ease;
+        }
+
+        h2 {
+            color: #004b9a;
+            font-weight: 700;
+            margin-top: 0;
+        }
+
+        /* Emergency Cards */
+        .card {
+            background: #e9f2ff;
+            padding: 20px;
+            margin: 18px 0;
+            border-radius: 14px;
+            border-left: 6px solid #0077ff;
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+        .card img {
+            width: 130px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table th, table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        table th {
+            background: #0077ff;
+            color: white;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 22px;
+            border-radius: 10px;
+            background: #0077ff;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.25s;
+        }
+        .btn:hover {
+            background: #005fcc;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 32px; }
+            header p { font-size: 18px; }
+
+            .card {
+                flex-direction: column;
+            }
+            .card img {
+                width: 100%;
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>คำแนะนำฉุกเฉิน</h1>
+    <p>คู่มือรับมือเหตุฉุกเฉินที่ทุกคนควรรู้</p>
+</header>
+
+<section>
+    <h2>ทำไมต้องรู้วิธีรับมือเหตุฉุกเฉิน?</h2>
+    <p>
+        เหตุฉุกเฉินเกิดขึ้นได้ทุกเวลา การรู้ขั้นตอนพื้นฐานจะช่วยลดความรุนแรงและเพิ่มความปลอดภัยให้คุณและคนรอบข้าง
+    </p>
+</section>
+
+<section>
+    <h2>วิธีรับมือเหตุฉุกเฉิน 5 สถานการณ์</h2>
+
+    <!-- ไฟไหม้ -->
+    <div class="card">
+        <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0CA2/production/_119243230_14342282573300.jpg.webp">
+        <div>
+            <h3>🔥 1. ไฟไหม้</h3>
+            <ul>
+                <li>ตั้งสติและรีบอพยพ</li>
+                <li>ใช้ผ้าชุบน้ำปิดจมูก</li>
+                <li>ห้ามย้อนกลับเข้าไป</li>
+                <li>โทร 199 ทันที</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- หมดสติ -->
+    <div class="card">
+        <img src="https://www.khaosod.co.th/wpapp/uploads/2024/08/8483.jpg">
+        <div>
+            <h3>🚑 2. ผู้ป่วยหมดสติ</h3>
+            <ul>
+                <li>เรียกเสียงดัง เขย่าตัวเบา ๆ</li>
+                <li>ตรวจการหายใจทันที</li>
+                <li>โทร 1669</li>
+                <li>ห้ามให้ดื่มน้ำหรือยา</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ไฟฟ้าช็อต -->
+    <div class="card">
+        <img src="https://ihealzy.com/wp-content/uploads/2020/08/Eletric-Shock42342.jpg">
+        <div>
+            <h3>⚡ 3. ไฟฟ้าช็อต</h3>
+            <ul>
+                <li>ปิดสวิตช์ไฟก่อนช่วย</li>
+                <li>ห้ามจับผู้ถูกช็อตโดยตรง</li>
+                <li>ใช้ไม้แห้งงัดสายไฟ</li>
+                <li>โทร 1669</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- น้ำท่วม -->
+    <div class="card">
+        <img src="https://themomentum.co/wp-content/uploads/2025/07/PA-24JUL4-scaled.jpg">
+        <div>
+            <h3>🌧 4. น้ำท่วมฉับพลัน</h3>
+            <ul>
+                <li>ขึ้นที่สูงทันที</li>
+                <li>ห้ามเดินผ่านน้ำแรง</li>
+                <li>ปิดเบรกเกอร์ไฟบ้าน</li>
+                <li>ฟังประกาศเตือนจากรัฐ</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- อุบัติเหตุบนถนน -->
+    <div class="card">
+        <img src="https://www.motowish.com/wp-content/uploads/2019/08/%E0%B8%AD%E0%B8%B8%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B9%83%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94.jpg">
+        <div>
+            <h3>🚗 5. อุบัติเหตุบนท้องถนน</h3>
+            <ul>
+                <li>เปิดไฟฉุกเฉิน</li>
+                <li>พาผู้บาดเจ็บไปที่ปลอดภัย</li>
+                <li>ตรวจบาดแผลเบื้องต้น</li>
+                <li>โทร 1669 หรือ 191</li>
+            </ul>
+        </div>
+    </div>
+
+</section>
+
+<section>
+    <h2>เบอร์ฉุกเฉินที่ควรรู้</h2>
+    <table>
+        <tr>
+            <th>หน่วยงาน</th>
+            <th>เบอร์โทร</th>
+        </tr>
+        <tr><td>เหตุด่วนเหตุร้าย</td><td>191</td></tr>
+        <tr><td>รถพยาบาล</td><td>1669</td></tr>
+        <tr><td>ดับเพลิง</td><td>199</td></tr>
+        <tr><td>อุบัติเหตุทางถนน</td><td>1197</td></tr>
+        <tr><td>สายด่วนสังคม</td><td>1300</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>แบบสอบถามความพึงพอใจ</h2>
+    <p>โปรดช่วยประเมินเว็บไซต์นี้เพื่อพัฒนาให้ดีขึ้น</p>
+
+    <p>
+        <a href="https://forms.gle/HFXLAcbsLgS3CVNz6" target="_blank" rel="noopener" class="btn">
+            เปิดแบบสอบถาม
+        </a>
+    </p>
+</section>
+
+<style>
+    .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        background-color: #4CAF50; /* สีเขียว */
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn:hover {
+        background-color: #45a049; /* เข้มขึ้นเมื่อชี้ */
+        transform: scale(1.05);
+    }
+</style>
+
+<section>
+    <h2>ผู้จัดทำเว็บไซต์</h2>
+    <p>
+        ชื่อ-สกุล: นางสาวมาลิสา แป้นเจริญ <br>
+        ชั้น: มัธยมศึกษาปีที่ 6 <br>
+        เลขที่: 27 <br>
+        รหัสนักเรียน: 2568-05-27 <br>
+        ปีการศึกษา 2568 <br>
+    </p>
+</section>
+
+<footer>
+    © นางสาวมาลิสา แป้นเจริญ มัธยมศึกษาปีที่ 6 ปีการศึกษา 2568 โรงเรียนวัดไร่ขิงวิทยา
+    เว็บไซต์นี้เป็นส่วนหนึ่งของรายวิชา ว30287 วิทยาการคำนวณ 6 
+    ครูผู้สอน นายประพันธ์ จาวสุวรรณวงษ์
+</footer>
+
+</body>
+</html>
